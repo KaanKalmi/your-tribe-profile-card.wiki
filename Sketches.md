@@ -8,3 +8,6 @@ sketch 2:
 sketch 3 to 8:
 ![sketch 3-8](https://github.com/KaanKalmi/your-tribe-profile-card/assets/144000125/4eedd230-4f44-45bd-8f64-8aa2acab2157)
 
+Breakdown sketch:
+
+![breakdown_schets](https://github.com/KaanKalmi/your-tribe-profile-card/assets/144000125/d6cff9d1-a5fa-49c9-b131-1ff66ef1bf64)
