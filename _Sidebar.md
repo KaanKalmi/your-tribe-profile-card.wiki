@@ -1,0 +1,1 @@
+# [home](https://github.com/KaanKalmi/your-tribe-profile-card/wiki)
